@@ -7,7 +7,7 @@ const links = [
   { name: "Experiencia", href: "#experience" },
   { name: "Habilidades", href: "#skills" },
   { name: "Proyectos", href: "#projects" },
-  { name: "Contacto", href: "#contact" },
+  //{ name: "Contacto", href: "#contact" },
   { name: "CV", href: "#contact" },
 ];
 

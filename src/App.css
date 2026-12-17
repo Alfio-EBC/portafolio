@@ -1,6 +1,6 @@
 
 /*Boton cv**/
-nav ul li:nth-child(6) {
+nav ul li:nth-child(5) {
     border:1px solid #00c950;
     transition: background-color 0.3s ease;
     border-radius: 4px;
@@ -18,4 +18,55 @@ nav ul li:nth-child(6n):hover {
   top: 0;
   left: 0;
   pointer-events: none;
+}
+
+
+
+/* SCROLLBAR FUTURISTA */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+/* Fondo */
+::-webkit-scrollbar-track {
+  background: #080D18;
+  border-radius: 10px;
+  border: 1px solid #17243A;
+}
+
+/* Barra */
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(
+    180deg,
+    #00F5FF,
+    #0878FF,
+    #7B2CFF
+  );
+  border-radius: 10px;
+  border: 2px solid #080D18;
+  box-shadow: 0 0 10px #00F5FF;
+}
+
+/* Hover */
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(
+    180deg,
+    #FFFFFF,
+    #00F5FF,
+    #7B2CFF
+  );
+  box-shadow: 0 0 15px #00F5FF;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #3c4762 #0b0f1b;
+}
+
+/* Selección */
+::selection {
+  background: #00D9FF;
+  color: #080D18;
 }
