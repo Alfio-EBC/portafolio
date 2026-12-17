@@ -150,9 +150,9 @@ export default function GsapBox() {
 
               <div className="space-y-1">
                 <span className="text-lg font-semibold tracking-wide block">{skill.title}</span>
-                <span className="text-xs text-slate-400 group-hover:text-green-400 transition-colors flex items-center gap-1">
+                <div className="mt-6 bg-green-600 hover:bg-green-700 px-5 py-2 rounded-lg text-white transition">
                   Ver experiencia &rarr;
-                </span>
+                </div>
               </div>
             </div>
           );
