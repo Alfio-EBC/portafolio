@@ -387,7 +387,7 @@ function Projects() {
             </button>
 
             <div className="flex flex-col lg:flex-row flex-1 overflow-hidden">
-              <div className="relative w-full lg:w-[60%] bg-slate-800 overflow-y-auto max-h-[95vh] flex items-center justify-center">
+              <div className="relative w-full lg:w-[60%] bg-slate-800 overflow-y-auto max-h-[95vh] flex items-start justify-center">
                 {currentSlide?.type === "youtube" ? (
                   <div className="w-full aspect-video">
                     <iframe
